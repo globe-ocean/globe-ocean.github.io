@@ -49,7 +49,7 @@ html{scroll-padding-top:156px}.coordinator-logos{margin:0;gap:24px}.coordinator-
 @media(max-width:850px){.nav-links a{font-size:18px;font-weight:600}}
 .obon-logo {
   display: block;
-  width: 96px;
+  width: 108px;
   max-width: 100%;
   height: auto;
   grid-column: 3;
@@ -58,7 +58,7 @@ html{scroll-padding-top:156px}.coordinator-logos{margin:0;gap:24px}.coordinator-
 }
 @media (max-width: 850px) {
   header.site-nav { grid-template-columns: minmax(0, 1fr) auto auto; }
-  .obon-logo { grid-column: 2; width: clamp(62px, 12vw, 82px); }
+  .obon-logo { grid-column: 2; width: clamp(70px, 13vw, 92px); }
   .menu-toggle { grid-column: 3; }
 }
 .network-section{padding-top:34px;padding-bottom:42px}.network-section .section-head{margin-bottom:20px}@media(max-width:650px){.network-section{padding-top:26px}}
